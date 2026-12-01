@@ -1,0 +1,19 @@
+[project]
+name = "adventofcode2026"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "und1n3", email = "undineunda5@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "ruff>=0.17.6",
+]
+
+[project.scripts]
+adventofcode2026 = "adventofcode2026:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
